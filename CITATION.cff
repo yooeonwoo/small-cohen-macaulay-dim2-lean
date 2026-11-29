@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "Small Cohen-Macaulay Modules in Dimension at Most Two in Lean 4"
+authors:
+  - family-names: "Yoo"
+    given-names: "Eonwoo"
+    orcid: "https://orcid.org/0009-0007-9145-8904"
+repository-code: "https://github.com/yooeonwoo/small-cohen-macaulay-dim2-lean"
+url: "https://github.com/yooeonwoo/small-cohen-macaulay-dim2-lean"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-11-29"
+identifiers:
+  - type: url
+    value: "https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000099&version=1"
+    description: "Palomar registry record PALOMAR-2026-11-28-000099 (version 1)"
+abstract: >-
+  A complete, sorry-free Lean 4 / Mathlib formalization proving that every
+  complete Noetherian local ring (R, m) of Krull dimension at most 2 admits a
+  small (maximal) Cohen-Macaulay module in the same universe as R. This matches
+  SmallCohenMacaulayModules.exists_isSmallCohenMacaulay.variants.ringKrullDim_le_two
+  and its supporting definitions IsLocalRing.IsSystemOfParameters and
+  Module.IsSmallCohenMacaulay from google-deepmind/formal-conjectures verbatim
+  in both namespace and type. The proof chooses a system of parameters in R and
+  passes to a complete local domain component A = R/P of the same Krull
+  dimension; in dimension 2, it forms the descending chain of saturated ideals
+  D_n = (x^n) : y^infty, proves their intersection vanishes by localization,
+  applies Chevalley's theorem and Artin-Rees to obtain D_{n+1} <= (x) for some
+  n, and shows directly that [x, y] is a regular sequence on the finitely
+  generated ideal D_n viewed as an R-module.
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "formalized mathematics"
+  - "small Cohen–Macaulay modules"
+  - "commutative algebra"

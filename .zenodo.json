@@ -1,0 +1,39 @@
+{
+  "title": "Small Cohen-Macaulay Modules in Dimension at Most Two in Lean 4",
+  "description": "<p>A complete, sorry-free Lean 4 / Mathlib formalization proving that every complete Noetherian local ring (R, m) of Krull dimension at most 2 admits a small (maximal) Cohen-Macaulay module in the same universe as R. This matches SmallCohenMacaulayModules.exists_isSmallCohenMacaulay.variants.ringKrullDim_le_two and its supporting definitions IsLocalRing.IsSystemOfParameters and Module.IsSmallCohenMacaulay from google-deepmind/formal-conjectures verbatim in both namespace and type. The proof chooses a system of parameters in R and passes to a complete local domain component A = R/P of the same Krull dimension; in dimension 2, it forms the descending chain of saturated ideals D_n = (x^n) : y^infty, proves their intersection vanishes by localization, applies Chevalley's theorem and Artin-Rees to obtain D_{n+1} &lt;= (x) for some n, and shows directly that [x, y] is a regular sequence on the finitely generated ideal D_n viewed as an R-module.</p>\n<p>Palomar registry record: <a href=\"https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000099&amp;version=1\">PALOMAR-2026-11-28-000099</a> (version 1), registered at source commit <code>9f8b2125d4049f06c36b00bfaccbe5cc9a284800</code>. Release v1.0.0 adds only the citation metadata files (.zenodo.json, CITATION.cff) on top of that commit; the Lean sources are unchanged.</p>\n<p>Classification: arXiv math.AC; MSC2020 13C14, 13H10, 13B35.</p>\n<p>Sources: Melvin Hochster, “Homological conjectures and lim Cohen-Macaulay sequences” (https://doi.org/10.1007/978-3-319-61943-9_11) [background]; Melvin Hochster, “Topics in the homological theory of modules over commutative rings” (https://doi.org/10.1090/cbms/024) [background]; Claude Chevalley, “On the notion of a ring of quotients of a prime ideal” (https://doi.org/10.1090/S0002-9904-1944-08120-2) [adapted].</p>\n<p>Developed with AI assistance under human direction; models, tooling and contributor roles are documented in the automation section of formalization.yaml and in the README.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Yoo, Eonwoo",
+      "orcid": "0009-0007-9145-8904"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "formalized mathematics",
+    "small Cohen–Macaulay modules",
+    "commutative algebra"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1007/978-3-319-61943-9_11",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/cbms/024",
+      "relation": "references"
+    },
+    {
+      "identifier": "https://doi.org/10.1090/S0002-9904-1944-08120-2",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000099&version=1",
+      "relation": "isDescribedBy"
+    }
+  ]
+}
