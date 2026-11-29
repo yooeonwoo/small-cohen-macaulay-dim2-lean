@@ -1,5 +1,7 @@
 # Small Cohen–Macaulay Modules in Dimension at Most Two in Lean 4
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24642436.svg)](https://doi.org/10.5281/zenodo.24642436)
+
 A complete, sorry-free, universe-polymorphic Lean 4 (`v4.35.0-rc2` / Mathlib `v4.35.0-rc2`) formalization proving the small (maximal) Cohen–Macaulay modules conjecture in Krull dimension at most 2:
 
 > **Theorem (`SmallCohenMacaulayModules.exists_isSmallCohenMacaulay.variants.ringKrullDim_le_two`).**
